@@ -1,0 +1,32 @@
+=========================================
+PRÁTICA 1: Análise Geral do Sistema
+=========================================
+
+📋 Preparação:
+- Certifique-se de ter o navegador aberto com 3 abas
+- Portal da PUCRS, site de notícias e vídeo no YouTube
+
+🔧 Executando comandos para análise do sistema...
+
+--- ITEM A: Informações da CPU ---
+Comando: lscpu
+scripts/pratica1-linux.sh: line 20: lscpu: command not found
+
+--- ITEM A: Monitoramento de Processos ---
+Comando: htop (pressione 'q' para sair)
+Aguarde 3 segundos antes de abrir o htop...
+scripts/pratica1-linux.sh: line 27: htop: command not found
+
+✅ Comandos executados com sucesso!
+
+📝 Próximos passos:
+1. Capture as telas dos comandos executados
+2. Edite as imagens com setas e círculos
+3. Responda aos itens B, C, D e E conforme o template
+4. Conecte suas respostas com os conceitos teóricos
+
+📚 Conceitos importantes desta prática:
+- Arquitetura de processadores
+- Hierarquia de cache
+- Diferença entre processo e thread
+- Multitasking e gerenciamento de recursos

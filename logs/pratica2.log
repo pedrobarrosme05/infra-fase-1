@@ -1,0 +1,28 @@
+=========================================
+PRÁTICA 2: Gerenciamento de Armazenamento
+=========================================
+
+🔧 Executando comandos para análise de armazenamento...
+
+--- ITEM A: Espaço em Disco ---
+Comando: df -h
+Filesystem                                             Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1                                        460Gi    10Gi   281Gi     4%    426k  2.9G    0%   /
+devfs                                                 204Ki   204Ki     0Bi   100%     709     0  100%   /dev
+/dev/disk3s6                                          460Gi    20Ki   281Gi     1%       0  2.9G    0%   /System/Volumes/VM
+/dev/disk3s2                                          460Gi   6.7Gi   281Gi     3%    1.3k  2.9G    0%   /System/Volumes/Preboot
+/dev/disk3s4                                          460Gi    12Mi   281Gi     1%      58  2.9G    0%   /System/Volumes/Update
+/dev/disk1s2                                          500Mi   6.0Mi   481Mi     2%       1  4.9M    0%   /System/Volumes/xarts
+/dev/disk1s1                                          500Mi   5.5Mi   481Mi     2%      34  4.9M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3                                          500Mi   2.4Mi   481Mi     1%      91  4.9M    0%   /System/Volumes/Hardware
+/dev/disk3s5                                          460Gi   161Gi   281Gi    37%    1.0M  2.9G    0%   /System/Volumes/Data
+map auto_home                                           0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+/Users/pedrobarros/Downloads/Visual Studio Code.app   460Gi   161Gi   281Gi    37%    1.0M  2.9G    0%   /private/var/folders/lh/c4bxnm3x29x6xyfwcwdrvbh40000gn/T/AppTranslocation/3514B91A-78F5-40D1-B80C-4CABE07A2C33
+
+--- ITEM B: Lista de Dispositivos de Bloco ---
+Comando: lsblk
+scripts/pratica2-linux.sh: line 20: lsblk: command not found
+
+--- ITEM B: Informações de Partições ---
+Comando: sudo fdisk -l
+Você pode ser solicitado a inserir sua senha...
