@@ -1,175 +1,292 @@
-# 🚀 Guia de Início Rápido - Infraestrutura Fase 1
+# 🚀 INÍCIO RÁPIDO - Fase 1
 
-## ⚡ Execução Rápida
+## 📋 Preparação Inicial
 
-### Para Linux/macOS:
-```bash
-# 1. Navegue até o diretório do projeto
-cd /caminho/para/infra-fase-1
+### 1. Abra seu navegador com 3 abas:
+- ✅ Portal da PUCRS: https://www.pucrs.br
+- ✅ Site de notícias (qualquer um)
+- ✅ Vídeo no YouTube (reproduzindo)
 
-# 2. Execute todas as práticas automaticamente
-./scripts/executar-todas-praticas.sh
-
-# OU execute individualmente:
-./scripts/pratica1-linux.sh
-./scripts/pratica2-linux.sh
-./scripts/pratica3-linux.sh
-./scripts/pratica4-linux.sh
-```
-
-### Para Windows:
-```powershell
-# Execute no PowerShell como Administrador
-./scripts/todas-praticas-windows.ps1
-```
-
-## 📋 Checklist Antes de Começar
-
-- [ ] **Navegador aberto** com 3 abas:
-  - Portal da PUCRS
-  - Site de notícias  
-  - Vídeo no YouTube
-
-- [ ] **Sistema preparado**:
-  - Linux: `htop` e `iotop` instalados
-  - Windows: Executar como Administrador
-  - **macOS**: Scripts adaptados automaticamente
-
-- [ ] **Software de edição** para capturas de tela
-
-## 🍎 Adaptações para macOS
-
-Os scripts foram adaptados para detectar automaticamente o macOS e usar comandos nativos:
-
-### Comandos Equivalentes macOS
-| Linux | macOS | Função |
-|-------|--------|---------|
-| `lscpu` | `sysctl machdep.cpu.*` | Info da CPU |
-| `htop` | `top` | Monitor de processos |
-| `iotop` | `iostat` | Monitor de I/O |
-| `free -h` | `vm_stat`, `sysctl vm.swapusage` | Info de memória |
-| `lsblk` | `diskutil list` | Lista de discos |
-| `fdisk -l` | `diskutil info /` | Info de partições |
-
-### Ferramentas Gráficas macOS
-- **Activity Monitor** → Monitoramento de processos
-- **Disk Utility** → Gerenciamento de discos
-- **System Information** → Informações do hardware
-
-## 📁 Onde Salvar as Capturas
-
-```
-capturas/
-├── pratica-1/
-│   ├── item-a-cpu-info.png
-│   ├── item-a-activity-monitor.png
-│   └── analises.md
-├── pratica-2/
-│   ├── item-a-disk-usage.png
-│   ├── item-b-disk-utility.png
-│   ├── item-d-memory-info.png
-│   └── analises.md
-├── pratica-3/
-│   ├── item-a-pipes.png
-│   ├── item-c-browser-tasks.png
-│   ├── item-f-process-kill.png
-│   └── analises.md
-└── pratica-4/
-    ├── item-a-top-baseline.png
-    ├── item-b-iostat-baseline.png
-    ├── item-c-top-video.png
-    ├── item-d-iostat-video.png
-    └── analises.md
-```
-
-## ✏️ Como Editar as Capturas
-
-1. **Setas vermelhas** → apontar dados específicos
-2. **Círculos** → destacar processos importantes  
-3. **Caixas de texto** → explicar valores
-4. **Qualidade alta** → mínimo 1080p
-
-## 📝 Preenchimento do Relatório
-
-1. **Use o template**: `docs/template-relatorio.md`
-2. **Copie para**: `relatorio-final.md`
-3. **Substitua os placeholders** `[...]`
-4. **Conecte com teoria** (mín. 3 linhas por análise)
-
-## 🆘 Resolução de Problemas
-
-### Linux
-```bash
-# Se htop não estiver instalado
-sudo apt install htop
-
-# Se iotop não estiver instalado  
-sudo apt install iotop
-
-# Permissões para scripts
-chmod +x scripts/*.sh
-```
-
-### macOS
-```bash
-# Permissões para scripts
-chmod +x scripts/*.sh
-
-# Se pstree não estiver disponível (opcional)
-brew install pstree
-
-# Para mais informações detalhadas do sistema
-system_profiler SPHardwareDataType
-system_profiler SPStorageDataType
-```
-
-### Windows
-- Execute PowerShell como **Administrador**
-- Baixe **Process Explorer** (Sysinternals)
-- Configure **ExecutionPolicy** se necessário:
-  ```powershell
-  Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
-  ```
-
-## 📚 Recursos de Apoio
-
-- **Conceitos**: `docs/referencias.md`
-- **Comandos**: Cada `praticas/pratica-X/README.md`
-- **Template**: `docs/template-relatorio.md`
-
-## ✅ Critérios de Avaliação
-
-- **Capturas (30%)**: Qualidade, edição, relevância
-- **Análise (50%)**: Fundamentação teórica, conexões
-- **Conclusões (20%)**: Síntese, aplicação prática
-
-## 🎯 Dicas de Sucesso
-
-1. **Execute passo a passo** - não tenha pressa
-2. **Capture tudo** - é melhor ter mais do que menos
-3. **Analise profundamente** - conecte sempre com teoria
-4. **Revise o relatório** - verifique ortografia e coerência
-5. **Teste os scripts** - execute uma prática como teste primeiro
-
-## 🖥️ Diferenças por Sistema
-
-### macOS (recomendado para este projeto)
-✅ **Scripts adaptados automaticamente**
-✅ **Comandos nativos do sistema**
-✅ **Ferramentas gráficas integradas**
-
-### Linux
-✅ **Scripts nativos**
-✅ **Comandos tradicionais**
-⚠️ **Pode precisar instalar htop/iotop**
-
-### Windows
-✅ **Scripts PowerShell**
-⚠️ **Requer privilégios de Administrador**
-⚠️ **Algumas ferramentas precisam ser baixadas**
+### 2. Tenha pronto:
+- Terminal aberto
+- Editor de imagens (para marcar capturas)
+- Gerenciador de Tarefas do navegador (Shift+Esc no Chrome)
 
 ---
 
-**Boa sorte com seu projeto! 🎓**
+## 🎯 Execução Rápida
 
-*Em caso de dúvidas, consulte `docs/referencias.md` ou os READMEs individuais de cada prática.*
+### PRÁTICA 1 - Análise Geral do Sistema
+
+Execute no terminal:
+
+```bash
+# Dar permissão de execução
+chmod +x scripts/pratica1-linux.sh
+
+# Executar script
+./scripts/pratica1-linux.sh
+```
+
+**Ou execute manualmente:**
+
+```bash
+# Informações da CPU
+sysctl -a | grep machdep.cpu
+sysctl -a | grep cache
+
+# Contagem de processos e threads
+ps -A | wc -l
+ps -M | wc -l
+
+# Listagem de arquivos
+ls -l /etc
+ls -l /etc | grep .conf
+```
+
+**📸 Capturas necessárias:**
+- Terminal com outputs dos comandos
+- **MARQUE:** núcleos, cache, processos, threads
+
+**📝 Respostas:** Veja `RESPOSTAS-PRATICAS.md` itens B, C, D, E, G, H
+
+---
+
+### PRÁTICA 2 - Análise de Navegador
+
+Execute no terminal:
+
+```bash
+# Dar permissão de execução
+chmod +x scripts/pratica2-linux.sh
+
+# Executar script (INTERATIVO)
+./scripts/pratica2-linux.sh
+```
+
+O script vai:
+1. ✅ Detectar seu navegador automaticamente
+2. ✅ Mostrar processos ordenados por CPU e Memória
+3. ✅ Guiar você no teste de SIGTERM e SIGKILL
+
+**📸 Capturas necessárias:**
+
+**ITEM A:** Gerenciador de Tarefas ordenado por CPU
+- Marque com **CÍRCULO VERMELHO** o maior consumidor
+
+**ITEM C:** Gerenciador de Tarefas ordenado por Memória
+- Marque com **CÍRCULO AZUL** o maior consumidor
+
+**ITEM G:** Terminal + Aba com erro
+1. Antes: Gerenciador mostrando PIDs
+2. Terminal executando `kill -15` e `kill -9`
+3. Aba mostrando **"Ah, não!"** (marque com círculo)
+
+**📝 Respostas:** Veja `RESPOSTAS-PRATICAS.md` itens B, D, E, F, H, I
+
+---
+
+## 📊 Checklist Completo
+
+### Prática 1
+- [ ] Executar comandos (Item A)
+- [ ] Capturar terminal com outputs marcados
+- [ ] Responder Item B (sockets, núcleos, lógicos)
+- [ ] Responder Item C (cache L1, L2)
+- [ ] Responder Item D (threads por processo)
+- [ ] Responder Item E (processo vs thread)
+- [ ] Capturar listagem de arquivos (Item F)
+- [ ] Responder Item G (diferença entre comandos)
+- [ ] Responder Item H (pipes e redirecionamento)
+
+### Prática 2
+- [ ] Capturar Gerenciador ordenado por CPU (Item A)
+- [ ] Responder Item B (justificar maior CPU)
+- [ ] Capturar Gerenciador ordenado por Memória (Item C)
+- [ ] Responder Item D (justificar maior memória)
+- [ ] Responder Item E (comparar CPU vs Memória)
+- [ ] Responder Item F (arquitetura multiprocesso)
+- [ ] Executar e capturar SIGTERM e SIGKILL (Item G)
+- [ ] Responder Item H (diferença entre sinais)
+- [ ] Responder Item I (isolamento de falhas)
+
+---
+
+## 📁 Organização dos Arquivos
+
+### Onde estão as respostas?
+```
+RESPOSTAS-PRATICAS.md  ← TODAS AS RESPOSTAS PRONTAS
+├── Prática 1 (Itens A-H)
+└── Prática 2 (Itens A-I)
+```
+
+### Onde colocar as capturas?
+```
+capturas/
+├── pratica-1/
+│   ├── item-a-comandos-cpu.png
+│   ├── item-f-listagem-arquivos.png
+│   └── ...
+└── pratica-2/
+    ├── item-a-cpu.png
+    ├── item-c-memoria.png
+    ├── item-g-sigterm.png
+    ├── item-g-sigkill.png
+    └── ...
+```
+
+---
+
+## 🎨 Dicas para Capturas de Tela
+
+### ✅ FAÇA:
+- Use círculos/setas **VERMELHAS** ou **AZUIS**
+- Adicione texto explicativo
+- Destaque exatamente o que foi pedido
+- Capture tela inteira (mostra contexto)
+
+### ❌ NÃO FAÇA:
+- Capturas sem marcações
+- Recortes muito pequenos
+- Imagens borradas
+- Esquecer de marcar elementos importantes
+
+### Ferramentas recomendadas (macOS):
+- **Cmd+Shift+4:** Captura de área
+- **Cmd+Shift+5:** Captura com controles
+- **Preview:** Editar imagens (Ferramentas → Anotar)
+- **Skitch:** App gratuito para anotações
+
+---
+
+## 🆘 Comandos Úteis
+
+### Ver processos do Chrome
+```bash
+ps aux | grep -i chrome | grep -v grep
+```
+
+### Ver processos ordenados por CPU
+```bash
+ps aux | sort -k3 -r | head -10
+```
+
+### Ver processos ordenados por Memória
+```bash
+ps aux | sort -k4 -r | head -10
+```
+
+### Encontrar PID de uma aba específica
+```bash
+# No Gerenciador do Chrome (Shift+Esc)
+# Ou via terminal:
+ps aux | grep "Chrome Helper (Renderer)"
+```
+
+### Testar sinais manualmente
+```bash
+# SIGTERM (graceful)
+kill -15 <PID>
+
+# SIGKILL (forçado)
+kill -9 <PID>
+```
+
+---
+
+## 📚 Documentos Importantes
+
+1. **RESPOSTAS-PRATICAS.md** ← Copie as respostas daqui
+2. **praticas/pratica-1/README.md** ← Instruções detalhadas
+3. **praticas/pratica-2/README.md** ← Instruções detalhadas
+4. **Template oficial da PUCRS** ← Cole suas respostas e capturas aqui
+
+---
+
+## ⚡ Atalhos do Gerenciador de Tarefas
+
+### Google Chrome
+- **Shift + Esc** → Gerenciador de Tarefas
+
+### Outros navegadores
+- **Firefox:** Menu → Mais → Gerenciador de Tarefas
+- **Safari:** Activity Monitor do macOS (Cmd+Space → "Activity Monitor")
+- **Edge:** Shift + Esc (mesmo do Chrome)
+
+---
+
+## 💡 Conceitos-Chave que Você Vai Aprender
+
+### Prática 1
+✅ Arquitetura de CPU (sockets, cores, threads)  
+✅ Hierarquia de cache (L1, L2, L3)  
+✅ Processo vs Thread  
+✅ Pipes e redirecionamento I/O  
+
+### Prática 2
+✅ Arquitetura multiprocesso do Chrome  
+✅ CPU-bound vs Memory-bound  
+✅ SIGTERM vs SIGKILL  
+✅ Isolamento de falhas (fault isolation)  
+✅ Sandboxing e segurança  
+
+---
+
+## 🎓 Próximos Passos
+
+1. ✅ Execute os scripts das práticas
+2. ✅ Tire e edite as capturas de tela
+3. ✅ Copie as respostas de `RESPOSTAS-PRATICAS.md`
+4. ✅ Cole no template oficial da PUCRS
+5. ✅ Revise se todas capturas estão marcadas
+6. ✅ Entregue no prazo!
+
+---
+
+## 📞 Precisa de Ajuda?
+
+### Problemas comuns:
+
+**"Comando não encontrado"**
+```bash
+# Instale ferramentas (se necessário)
+# No macOS, a maioria já vem instalada
+```
+
+**"Permissão negada ao executar script"**
+```bash
+chmod +x scripts/*.sh
+```
+
+**"Navegador não detectado"**
+```bash
+# Certifique-se que o navegador está aberto
+# O script detecta: Chrome, Safari, Firefox, Edge
+```
+
+**"ps -M retorna valor errado"**
+```bash
+# No macOS, use este comando alternativo:
+ps -M -o comm | wc -l
+```
+
+---
+
+## ✨ Dica Final
+
+**As respostas já estão prontas em `RESPOSTAS-PRATICAS.md`!**
+
+Você só precisa:
+1. Tirar as capturas de tela
+2. Editar com marcações
+3. Copiar as respostas para o template da PUCRS
+
+Todas as respostas têm:
+- ✅ Justificativas técnicas completas
+- ✅ Referências aos conceitos de aula
+- ✅ Exemplos práticos
+- ✅ Analogias para facilitar entendimento
+- ✅ Mínimo de 3 linhas (conforme exigido)
+
+**Boa sorte! 🚀**
